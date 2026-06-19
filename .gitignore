@@ -1,0 +1,5 @@
+venv/
+.env
+frontend/node_modules/
+AI_PROJECT_BRIEFING_PROMPT.md
+IT_Job_Market_Dashboard_Report.docx

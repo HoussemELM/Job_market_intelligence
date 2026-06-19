@@ -1,0 +1,103 @@
+# =============================================================
+#  .dockerignore - excluded from EVERY `docker build` context.
+#  Same syntax as .gitignore.
+#  Goal: smaller build context, faster builds, no secrets baked
+#        into images, no host-specific cruft.
+# =============================================================
+
+# ── Version control ─────────────────────────────────────────
+.git/
+.gitignore
+.github/
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual envs (let Docker install fresh inside the image)
+venv/
+.venv/
+env/
+
+# ── Node / front-end ────────────────────────────────────────
+# node_modules is reinstalled inside the build stage. Shipping
+# host modules into the build context can cause platform
+# mismatches (Windows binaries inside a Linux image).
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.parcel-cache/
+**/node_modules/
+
+# ── Secrets — NEVER bake these in ───────────────────────────
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+**/.env.local
+**/.env.*.local
+
+# ── Raw scraped data (big, host-only) ───────────────────────
+# We mount `data/` from the host in docker-compose. No need
+# to copy the multi-MB raw scrapes into the image layer.
+data/raw/
+data/processed/
+
+# ── Notebooks & EDA artifacts ───────────────────────────────
+# The pipeline image doesn't run notebooks at runtime; the
+# 1.2 MB .ipynb file and PNG figures don't belong in the
+# production container.
+notebooks/
+*.ipynb
+*.ipynb_checkpoints
+notebooks/figures/*.png
+
+# ── Documentation that doesn't need to ship ─────────────────
+PRESENTATION_GUIDE.md
+AI_PROJECT_BRIEFING_PROMPT.md
+AI_CURRENT_STATE_PROMPT.md
+AI_INTEGRATION_STEP1_DONE_PROMPT.md
+*.docx
+docs/
+
+# ── IDE / OS noise ──────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Build / log noise ───────────────────────────────────────
+*.log
+logs/
+dist/
+build/
+tmp/
+*.tmp
+
+# ── Docker meta (avoid recursive context) ───────────────────
+Dockerfile
+.dockerignore
+docker-compose.yml
+docker-compose.*.yml
+
+# ── Test artifacts ──────────────────────────────────────────
+.coverage
+.pytest_cache/
+coverage.xml
+test-results/

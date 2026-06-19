@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pandas>=2.0
+pydantic>=2.0
+# RAG (optional — chatbot falls back to rule-based if these are missing)
+sentence-transformers>=2.5
+numpy>=1.24
+# LLM backends
+# openai: enabled by default when OPENAI_API_KEY is set in .env (auto mode).
+# anthropic: optional, only used when LLM_BACKEND=anthropic.
+openai>=1.0
+# anthropic>=0.20

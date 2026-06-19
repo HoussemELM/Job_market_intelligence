@@ -1,0 +1,1 @@
+import{k as r,H as t}from"./index-CFsn_kyI.js";import{w as a}from"./locations-DRqAmNPx.js";const e={async list(){try{const o=await r.get("/locations");return t(o)}catch(o){throw console.error("[locationsService] list failed",o),o}},coords:a};export{e as l};

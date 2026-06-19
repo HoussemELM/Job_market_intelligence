@@ -1,0 +1,146 @@
+[
+  {
+    "skill": "SIEM",
+    "count": 9,
+    "growth": -1.0,
+    "group": "Security"
+  },
+  {
+    "skill": "Linux",
+    "count": 8,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "Excel",
+    "count": 6,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "VPN",
+    "count": 6,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "Vue",
+    "count": 5,
+    "growth": -1.0,
+    "group": "Web"
+  },
+  {
+    "skill": "Python",
+    "count": 5,
+    "growth": -1.0,
+    "group": "Languages"
+  },
+  {
+    "skill": "PowerShell",
+    "count": 5,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "Bash",
+    "count": 3,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "PHP",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Languages"
+  },
+  {
+    "skill": "JavaScript",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Languages"
+  },
+  {
+    "skill": "Tableau",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Data"
+  },
+  {
+    "skill": "Cisco",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Security"
+  },
+  {
+    "skill": "WAF",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "Firewall",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "Azure",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Cloud"
+  },
+  {
+    "skill": "AutoCAD",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "SQL",
+    "count": 2,
+    "growth": -1.0,
+    "group": "Data"
+  },
+  {
+    "skill": "SAP",
+    "count": 1,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "Odoo",
+    "count": 1,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "SQL Server",
+    "count": 1,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "Windows Server",
+    "count": 1,
+    "growth": -1.0,
+    "group": "Tools"
+  },
+  {
+    "skill": "TensorFlow",
+    "count": 1,
+    "growth": -1.0,
+    "group": "AI"
+  },
+  {
+    "skill": "PyTorch",
+    "count": 1,
+    "growth": -1.0,
+    "group": "AI"
+  },
+  {
+    "skill": "Scikit-learn",
+    "count": 1,
+    "growth": -1.0,
+    "group": "AI"
+  }
+]

@@ -1,0 +1,1 @@
+const a=new Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1}),o=new Intl.NumberFormat("en",{style:"percent",maximumFractionDigits:1}),e=t=>a.format(t),m=t=>o.format(t),r=t=>new Date(t).toLocaleDateString("en",{day:"2-digit",month:"short",year:"numeric"}),c=t=>`${t>0?"+":""}${t.toFixed(1)}%`;export{r as a,c as b,m as c,e as f};

@@ -1,0 +1,248 @@
+[
+  {
+    "wilaya": "Alger",
+    "count": 445,
+    "topCategory": "Software Engineering",
+    "growth": -0.998
+  },
+  {
+    "wilaya": "Oran",
+    "count": 41,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Blida",
+    "count": 34,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Boumerdes",
+    "count": 25,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Setif",
+    "count": 14,
+    "topCategory": "Software Engineering",
+    "growth": -0.923
+  },
+  {
+    "wilaya": "Tipaza",
+    "count": 14,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Tizi Ouzou",
+    "count": 10,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Constantine",
+    "count": 7,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Chlef",
+    "count": 7,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Medea",
+    "count": 7,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Bejaia",
+    "count": 6,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Bordj Bou Arreridj",
+    "count": 6,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Mostaganem",
+    "count": 5,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Djelfa",
+    "count": 5,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Tebessa",
+    "count": 4,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Jijel",
+    "count": 4,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "El Oued",
+    "count": 4,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Ouargla",
+    "count": 4,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Remote",
+    "count": 4,
+    "topCategory": "Web Development",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Tlemcen",
+    "count": 4,
+    "topCategory": "Software Engineering",
+    "growth": -0.667
+  },
+  {
+    "wilaya": "M'Sila",
+    "count": 3,
+    "topCategory": "Mobile Development",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Mascara",
+    "count": 3,
+    "topCategory": "Product & Design",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Batna",
+    "count": 3,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Annaba",
+    "count": 3,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Sidi Bel Abbes",
+    "count": 3,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Bouira",
+    "count": 3,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Ain Defla",
+    "count": 2,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Skikda",
+    "count": 2,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Oum El Bouaghi",
+    "count": 2,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Tiaret",
+    "count": 2,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Adrar",
+    "count": 1,
+    "topCategory": "Cybersecurity",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Bechar",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Relizane",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Mila",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "El Tarf",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "El M'Ghair",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Touggourt",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Saida",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "Tissemsilt",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "In Salah",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  },
+  {
+    "wilaya": "In Guezzam",
+    "count": 1,
+    "topCategory": "Software Engineering",
+    "growth": -1.0
+  }
+]

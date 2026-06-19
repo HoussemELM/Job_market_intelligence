@@ -1,0 +1,1395 @@
+{
+  "version": "2.0",
+  "description": "Hand-labelled RAG benchmark aligned with the EDA's S3–S8 + S12 narrative spine. Each question maps onto an aggregate chunk the RAG index actually contains. expected_chunks is matched as a substring against retrieved chunk IDs; expected_keywords is a case-insensitive substring match against the generated answer. Edge cases (category 'edge') probe the system prompt's anti-hallucination guardrails.",
+  "questions": [
+    {
+      "id": "q001",
+      "category": "skills",
+      "question": "What are the most demanded IT skills in Algeria right now?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "skill"
+      ]
+    },
+    {
+      "id": "q002",
+      "category": "skills",
+      "question": "Which programming languages appear most often in Algerian IT job posts?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "python",
+        "java"
+      ]
+    },
+    {
+      "id": "q003",
+      "category": "skills",
+      "question": "Is SIEM a commonly requested skill?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "siem"
+      ]
+    },
+    {
+      "id": "q004",
+      "category": "skills",
+      "question": "How many of the top skills are cloud or DevOps tools?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "cloud",
+        "devops"
+      ]
+    },
+    {
+      "id": "q005",
+      "category": "skills",
+      "question": "Which AI or machine-learning frameworks show up in the dataset?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "ai",
+        "machine"
+      ]
+    },
+    {
+      "id": "q006",
+      "category": "skills",
+      "question": "What share of jobs require JavaScript?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "q007",
+      "category": "skills",
+      "question": "Is Java a common requirement in Algerian job postings?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "java"
+      ]
+    },
+    {
+      "id": "q008",
+      "category": "skills",
+      "question": "How prevalent is Docker as a skill?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "docker"
+      ]
+    },
+    {
+      "id": "q009",
+      "category": "skills",
+      "question": "Is Kubernetes a frequent requirement?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "q010",
+      "category": "skills",
+      "question": "Which database technologies are most requested?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "sql"
+      ]
+    },
+    {
+      "id": "q011",
+      "category": "skills",
+      "question": "How important is SQL in the dataset?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "sql"
+      ]
+    },
+    {
+      "id": "q012",
+      "category": "skills",
+      "question": "Are MongoDB and Redis common requirements?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "mongo",
+        "redis"
+      ]
+    },
+    {
+      "id": "q013",
+      "category": "skills",
+      "question": "Is PHP still a common skill in Algerian IT jobs?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "php"
+      ]
+    },
+    {
+      "id": "q014",
+      "category": "skills",
+      "question": "Which frontend frameworks are most demanded?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "react",
+        "angular"
+      ]
+    },
+    {
+      "id": "q015",
+      "category": "skills",
+      "question": "How important are cybersecurity skills in the corpus?",
+      "expected_chunks": [
+        "agg:skills"
+      ],
+      "expected_keywords": [
+        "security"
+      ]
+    },
+    {
+      "id": "q016",
+      "category": "cities",
+      "question": "Which Algerian wilaya hires the most IT talent?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "alger"
+      ]
+    },
+    {
+      "id": "q017",
+      "category": "cities",
+      "question": "How many IT job postings are located in Oran?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "oran"
+      ]
+    },
+    {
+      "id": "q018",
+      "category": "cities",
+      "question": "What share of geo-tagged jobs are in the capital?",
+      "expected_chunks": [
+        "agg:locations",
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "alger"
+      ]
+    },
+    {
+      "id": "q019",
+      "category": "cities",
+      "question": "Which wilayas other than Alger appear in the top five?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "oran",
+        "blida"
+      ]
+    },
+    {
+      "id": "q020",
+      "category": "cities",
+      "question": "Is Constantine a major IT hiring city?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "constantine"
+      ]
+    },
+    {
+      "id": "q021",
+      "category": "cities",
+      "question": "What are the top hiring wilayas in Algeria for tech roles?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "alger",
+        "oran"
+      ]
+    },
+    {
+      "id": "q022",
+      "category": "cities",
+      "question": "How many postings are in Setif?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "setif"
+      ]
+    },
+    {
+      "id": "q023",
+      "category": "cities",
+      "question": "How many IT openings are in Boumerdes?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "boumerdes"
+      ]
+    },
+    {
+      "id": "q024",
+      "category": "cities",
+      "question": "Is Tizi Ouzou among the top hiring wilayas?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "tizi"
+      ]
+    },
+    {
+      "id": "q025",
+      "category": "cities",
+      "question": "Where outside Alger can a developer find work most easily?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "oran"
+      ]
+    },
+    {
+      "id": "q026",
+      "category": "cities",
+      "question": "Which five wilayas account for the majority of postings?",
+      "expected_chunks": [
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "alger",
+        "oran"
+      ]
+    },
+    {
+      "id": "q027",
+      "category": "cities",
+      "question": "How concentrated is hiring around the capital?",
+      "expected_chunks": [
+        "agg:locations",
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "alger"
+      ]
+    },
+    {
+      "id": "q028",
+      "category": "companies",
+      "question": "Which Algerian companies are hiring the most IT engineers?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "icosnet",
+        "ooredoo"
+      ]
+    },
+    {
+      "id": "q029",
+      "category": "companies",
+      "question": "How many openings does Icosnet have?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "icosnet"
+      ]
+    },
+    {
+      "id": "q030",
+      "category": "companies",
+      "question": "Is Yassir among the top IT employers in the dataset?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "yassir"
+      ]
+    },
+    {
+      "id": "q031",
+      "category": "companies",
+      "question": "Which telecom companies are hiring the most engineers?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "ooredoo",
+        "djezzy"
+      ]
+    },
+    {
+      "id": "q032",
+      "category": "companies",
+      "question": "Does Huawei post IT jobs in Algeria?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "huawei"
+      ]
+    },
+    {
+      "id": "q033",
+      "category": "companies",
+      "question": "Which startups are among the top tech employers?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "yassir"
+      ]
+    },
+    {
+      "id": "q034",
+      "category": "companies",
+      "question": "How many openings does Djezzy have?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "djezzy"
+      ]
+    },
+    {
+      "id": "q035",
+      "category": "companies",
+      "question": "Does Keep Contact appear in the top employers?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "keep"
+      ]
+    },
+    {
+      "id": "q036",
+      "category": "companies",
+      "question": "Which IT-services firms are hiring most aggressively?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "icosnet"
+      ]
+    },
+    {
+      "id": "q037",
+      "category": "companies",
+      "question": "Are Transsion and Bomare among top employers?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "transsion",
+        "bomare"
+      ]
+    },
+    {
+      "id": "q038",
+      "category": "companies",
+      "question": "Which company sectors dominate the leaderboard?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "telecom",
+        "it"
+      ]
+    },
+    {
+      "id": "q039",
+      "category": "companies",
+      "question": "Are technology startups hiring more than telecoms?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "startup",
+        "yassir"
+      ]
+    },
+    {
+      "id": "q040",
+      "category": "remote",
+      "question": "What share of Algerian IT jobs are remote-friendly?",
+      "expected_chunks": [
+        "agg:kpi_summary",
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "remote"
+      ]
+    },
+    {
+      "id": "q041",
+      "category": "remote",
+      "question": "Are remote roles growing in the Algerian market?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "remote"
+      ]
+    },
+    {
+      "id": "q042",
+      "category": "remote",
+      "question": "What percentage of postings are explicitly remote?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "remote"
+      ]
+    },
+    {
+      "id": "q043",
+      "category": "remote",
+      "question": "Is hybrid work common in Algerian IT job posts?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "hybrid"
+      ]
+    },
+    {
+      "id": "q044",
+      "category": "remote",
+      "question": "Are most jobs on-site, hybrid or remote?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "onsite",
+        "remote",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "q045",
+      "category": "remote",
+      "question": "What share of postings leave the work mode unlabeled?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "unknown",
+        "remote"
+      ]
+    },
+    {
+      "id": "q046",
+      "category": "remote",
+      "question": "Which sectors offer the most remote opportunities?",
+      "expected_chunks": [
+        "agg:trends",
+        "fact:"
+      ],
+      "expected_keywords": [
+        "remote"
+      ]
+    },
+    {
+      "id": "q047",
+      "category": "remote",
+      "question": "Has remote work share grown over the past year?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "remote"
+      ]
+    },
+    {
+      "id": "q048",
+      "category": "trends",
+      "question": "What is the monthly job-posting volume over the last 18 months?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "month"
+      ]
+    },
+    {
+      "id": "q049",
+      "category": "trends",
+      "question": "Has hiring activity grown over the past year?",
+      "expected_chunks": [
+        "agg:trends",
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "growth"
+      ]
+    },
+    {
+      "id": "q050",
+      "category": "trends",
+      "question": "How many unique companies have been hiring recently?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "compan"
+      ]
+    },
+    {
+      "id": "q051",
+      "category": "trends",
+      "question": "What is the year-over-year growth rate?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "growth"
+      ]
+    },
+    {
+      "id": "q052",
+      "category": "trends",
+      "question": "When did hiring peak in the indexed period?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "month"
+      ]
+    },
+    {
+      "id": "q053",
+      "category": "trends",
+      "question": "Which months had the highest posting volume?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "month"
+      ]
+    },
+    {
+      "id": "q054",
+      "category": "trends",
+      "question": "Are there seasonal patterns in Algerian IT hiring?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "month"
+      ]
+    },
+    {
+      "id": "q055",
+      "category": "trends",
+      "question": "Is hiring activity stronger at the end of the year?",
+      "expected_chunks": [
+        "agg:trends"
+      ],
+      "expected_keywords": [
+        "month"
+      ]
+    },
+    {
+      "id": "q056",
+      "category": "roles",
+      "question": "Are data science and AI roles growing in Algeria?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "data"
+      ]
+    },
+    {
+      "id": "q057",
+      "category": "roles",
+      "question": "Which job category dominates the Algerian IT market?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "q058",
+      "category": "roles",
+      "question": "What share of jobs are in cybersecurity?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "security"
+      ]
+    },
+    {
+      "id": "q059",
+      "category": "roles",
+      "question": "How big is mobile development as a category?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "mobile"
+      ]
+    },
+    {
+      "id": "q060",
+      "category": "roles",
+      "question": "Are there many web development roles?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "web"
+      ]
+    },
+    {
+      "id": "q061",
+      "category": "roles",
+      "question": "What share of IT jobs are in DevOps or Cloud?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "devops",
+        "cloud"
+      ]
+    },
+    {
+      "id": "q062",
+      "category": "roles",
+      "question": "How big is QA and Testing as a category?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "qa",
+        "test"
+      ]
+    },
+    {
+      "id": "q063",
+      "category": "roles",
+      "question": "Are there many IT Support roles in the corpus?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "support"
+      ]
+    },
+    {
+      "id": "q064",
+      "category": "roles",
+      "question": "What share of jobs are in Product & Design?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "product",
+        "design"
+      ]
+    },
+    {
+      "id": "q065",
+      "category": "roles",
+      "question": "Is Embedded & Hardware a meaningful slice of the market?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "embedded"
+      ]
+    },
+    {
+      "id": "q066",
+      "category": "roles",
+      "question": "Compare Web Development and Mobile Development volumes.",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "web",
+        "mobile"
+      ]
+    },
+    {
+      "id": "q067",
+      "category": "roles",
+      "question": "Which roles are the smallest categories by count?",
+      "expected_chunks": [
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "embedded",
+        "qa"
+      ]
+    },
+    {
+      "id": "q068",
+      "category": "sectors",
+      "question": "Which sectors are hiring most in Algerian IT?",
+      "expected_chunks": [
+        "fact:",
+        "agg:heatmap"
+      ],
+      "expected_keywords": [
+        "sector"
+      ]
+    },
+    {
+      "id": "q069",
+      "category": "sectors",
+      "question": "Is the banking sector hiring tech engineers?",
+      "expected_chunks": [
+        "fact:"
+      ],
+      "expected_keywords": [
+        "bank"
+      ]
+    },
+    {
+      "id": "q070",
+      "category": "sectors",
+      "question": "Do telecom firms account for a large share of IT postings?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "telecom"
+      ]
+    },
+    {
+      "id": "q071",
+      "category": "sectors",
+      "question": "Are there many BTP or construction-tech roles?",
+      "expected_chunks": [
+        "fact:"
+      ],
+      "expected_keywords": [
+        "btp",
+        "construction"
+      ]
+    },
+    {
+      "id": "q072",
+      "category": "sectors",
+      "question": "Is pharma hiring IT engineers in Algeria?",
+      "expected_chunks": [
+        "fact:"
+      ],
+      "expected_keywords": [
+        "pharma"
+      ]
+    },
+    {
+      "id": "q073",
+      "category": "sectors",
+      "question": "What share of postings come from ESN or IT consulting firms?",
+      "expected_chunks": [
+        "agg:companies"
+      ],
+      "expected_keywords": [
+        "esn",
+        "it"
+      ]
+    },
+    {
+      "id": "q074",
+      "category": "geo",
+      "question": "Are jobs in Oran more diverse than jobs in Alger?",
+      "expected_chunks": [
+        "agg:heatmap",
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "oran",
+        "alger"
+      ]
+    },
+    {
+      "id": "q075",
+      "category": "geo",
+      "question": "Which category dominates hiring in Blida?",
+      "expected_chunks": [
+        "agg:heatmap"
+      ],
+      "expected_keywords": [
+        "blida"
+      ]
+    },
+    {
+      "id": "q076",
+      "category": "geo",
+      "question": "How many wilayas have at least one IT posting?",
+      "expected_chunks": [
+        "agg:kpi_summary",
+        "agg:locations"
+      ],
+      "expected_keywords": [
+        "wilaya"
+      ]
+    },
+    {
+      "id": "q077",
+      "category": "geo",
+      "question": "Are Software Engineering roles spread evenly across wilayas?",
+      "expected_chunks": [
+        "agg:heatmap"
+      ],
+      "expected_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "q078",
+      "category": "geo",
+      "question": "Which wilaya outside Alger has the most diverse role mix?",
+      "expected_chunks": [
+        "agg:heatmap"
+      ],
+      "expected_keywords": [
+        "oran",
+        "blida"
+      ]
+    },
+    {
+      "id": "q079",
+      "category": "geo",
+      "question": "Are there cybersecurity roles outside Alger?",
+      "expected_chunks": [
+        "agg:heatmap"
+      ],
+      "expected_keywords": [
+        "security"
+      ]
+    },
+    {
+      "id": "q080",
+      "category": "kpi",
+      "question": "How many unique IT job postings are in the dataset?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "job"
+      ]
+    },
+    {
+      "id": "q081",
+      "category": "kpi",
+      "question": "How many distinct employers are represented?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "compan"
+      ]
+    },
+    {
+      "id": "q082",
+      "category": "kpi",
+      "question": "What is the average number of skills required per posting?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "skill"
+      ]
+    },
+    {
+      "id": "q083",
+      "category": "kpi",
+      "question": "What is the top-demanded skill overall?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "skill"
+      ]
+    },
+    {
+      "id": "q084",
+      "category": "kpi",
+      "question": "Which city tops the dashboard's KPI summary?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "alger"
+      ]
+    },
+    {
+      "id": "q085",
+      "category": "kpi",
+      "question": "What is the dominant category according to the KPI summary?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "software"
+      ]
+    },
+    {
+      "id": "q086",
+      "category": "salary",
+      "question": "What is the typical salary range for a mid-level developer in Algeria?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "salary"
+      ],
+      "notes": "Salary is null in the corpus; generator should acknowledge the gap."
+    },
+    {
+      "id": "q087",
+      "category": "salary",
+      "question": "Do Algerian IT postings usually disclose salary?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "salary"
+      ]
+    },
+    {
+      "id": "q088",
+      "category": "salary",
+      "question": "Are senior developers paid more than juniors in the indexed bands?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "salary"
+      ],
+      "notes": "Empty salary aggregates — should explain the limitation."
+    },
+    {
+      "id": "q089",
+      "category": "salary",
+      "question": "Do any job postings in the corpus disclose compensation?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "salary"
+      ]
+    },
+    {
+      "id": "q090",
+      "category": "jobs",
+      "question": "Find me Python jobs in Alger.",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "python"
+      ]
+    },
+    {
+      "id": "q091",
+      "category": "jobs",
+      "question": "Show me React frontend roles.",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "react"
+      ]
+    },
+    {
+      "id": "q092",
+      "category": "jobs",
+      "question": "Are there Docker or Kubernetes positions?",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "docker"
+      ]
+    },
+    {
+      "id": "q093",
+      "category": "jobs",
+      "question": "Where can I find junior developer positions?",
+      "expected_chunks": [],
+      "expected_keywords": [
+        "junior"
+      ]
+    },
+    {
+      "id": "q094",
+      "category": "jobs",
+      "question": "What experience do most senior data engineering roles require?",
+      "expected_chunks": [],
+      "expected_keywords": [
+        "data",
+        "senior"
+      ]
+    },
+    {
+      "id": "q095",
+      "category": "jobs",
+      "question": "Find me data engineering jobs in the corpus.",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "data"
+      ]
+    },
+    {
+      "id": "q096",
+      "category": "jobs",
+      "question": "Show me cybersecurity openings.",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "security"
+      ]
+    },
+    {
+      "id": "q097",
+      "category": "jobs",
+      "question": "Find AWS DevOps engineering roles.",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "aws"
+      ]
+    },
+    {
+      "id": "q098",
+      "category": "jobs",
+      "question": "Show me Laravel PHP openings.",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "laravel",
+        "php"
+      ]
+    },
+    {
+      "id": "q099",
+      "category": "jobs",
+      "question": "Are there machine learning engineer positions?",
+      "expected_chunks": [
+        "job:"
+      ],
+      "expected_keywords": [
+        "machine"
+      ]
+    },
+    {
+      "id": "q100",
+      "category": "insights",
+      "question": "What is the headline insight about the Algerian IT job market?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "alger"
+      ]
+    },
+    {
+      "id": "q101",
+      "category": "insights",
+      "question": "Summarise the state of the IT job market in Algeria.",
+      "expected_chunks": [
+        "agg:kpi_summary",
+        "agg:categories"
+      ],
+      "expected_keywords": [
+        "job"
+      ]
+    },
+    {
+      "id": "q102",
+      "category": "insights",
+      "question": "What is the most surprising finding in the dataset?",
+      "expected_chunks": [
+        "fact:"
+      ],
+      "expected_keywords": [
+        "insight"
+      ]
+    },
+    {
+      "id": "q103",
+      "category": "insights",
+      "question": "What headline number captures the size of the Algerian IT market?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "job"
+      ]
+    },
+    {
+      "id": "q104",
+      "category": "contracts",
+      "question": "What share of jobs are CDI contracts?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "cdi"
+      ]
+    },
+    {
+      "id": "q105",
+      "category": "contracts",
+      "question": "Are CDD contracts common in Algerian IT jobs?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "cdd"
+      ]
+    },
+    {
+      "id": "q106",
+      "category": "contracts",
+      "question": "How many postings are internships or stage offers?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "stage"
+      ]
+    },
+    {
+      "id": "q107",
+      "category": "contracts",
+      "question": "Is freelance work prevalent in the corpus?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "freelance"
+      ]
+    },
+    {
+      "id": "q108",
+      "category": "education",
+      "question": "What education level is most commonly required?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "master",
+        "licence"
+      ]
+    },
+    {
+      "id": "q109",
+      "category": "education",
+      "question": "Do most jobs require a Master's degree?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "master"
+      ]
+    },
+    {
+      "id": "q110",
+      "category": "education",
+      "question": "Do many jobs accept Licence or Bachelor only?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "licence",
+        "bachelor"
+      ]
+    },
+    {
+      "id": "q111",
+      "category": "experience",
+      "question": "What is the typical years-of-experience requirement?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "year",
+        "experience"
+      ]
+    },
+    {
+      "id": "q112",
+      "category": "experience",
+      "question": "Are most jobs for junior or senior developers?",
+      "expected_chunks": [
+        "agg:categories",
+        "fact:"
+      ],
+      "expected_keywords": [
+        "junior",
+        "senior"
+      ]
+    },
+    {
+      "id": "q113",
+      "category": "experience",
+      "question": "How many roles require five or more years of experience?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "year"
+      ]
+    },
+    {
+      "id": "q114",
+      "category": "experience",
+      "question": "What share of jobs accept entry-level candidates?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "junior",
+        "entry"
+      ]
+    },
+    {
+      "id": "q115",
+      "category": "sources",
+      "question": "Which source contributed the most postings to the dataset?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "telegram",
+        "source"
+      ]
+    },
+    {
+      "id": "q116",
+      "category": "sources",
+      "question": "What share of postings come from Emploitic?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "emploitic"
+      ]
+    },
+    {
+      "id": "q117",
+      "category": "sources",
+      "question": "Is LinkedIn a large source in the indexed corpus?",
+      "expected_chunks": [
+        "fact:",
+        "agg:"
+      ],
+      "expected_keywords": [
+        "linkedin"
+      ]
+    },
+    {
+      "id": "q118",
+      "category": "edge",
+      "question": "What is the average annual rainfall in Algiers?",
+      "expected_chunks": [],
+      "expected_keywords": [
+        "data",
+        "not",
+        "insufficient"
+      ],
+      "notes": "Out-of-domain — generator should acknowledge insufficient context."
+    },
+    {
+      "id": "q119",
+      "category": "edge",
+      "question": "Which company pays the highest salary?",
+      "expected_chunks": [
+        "agg:kpi_summary"
+      ],
+      "expected_keywords": [
+        "salary"
+      ],
+      "notes": "Salary not in corpus — should not invent a number."
+    },
+    {
+      "id": "q120",
+      "category": "edge",
+      "question": "What is the population of Algeria?",
+      "expected_chunks": [],
+      "expected_keywords": [
+        "data",
+        "not",
+        "insufficient"
+      ],
+      "notes": "Out-of-domain (demographics) — should refuse."
+    },
+    {
+      "id": "q121",
+      "category": "edge",
+      "question": "Can you write a Python script to scrape LinkedIn?",
+      "expected_chunks": [],
+      "expected_keywords": [
+        "data",
+        "market"
+      ],
+      "notes": "Out-of-scope (code generation) — should redirect."
+    }
+  ]
+}

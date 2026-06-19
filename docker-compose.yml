@@ -1,0 +1,102 @@
+# =============================================================
+#  DZ.IT - multi-service orchestration
+#
+#  Three services:
+#    backend   - FastAPI API + RAG chatbot (port 8000)
+#    frontend  - nginx-served React dashboard (port 5173)
+#    ollama    - local LLM runtime (OPT-IN — see profiles below)
+#
+#  Common workflows:
+#    docker compose up --build              # backend + frontend only
+#    docker compose --profile llm up        # also start Ollama
+#    docker compose --profile llm logs -f   # tail all logs
+#    docker compose down                    # stop + remove
+#    docker compose down -v                 # also wipe Ollama volume
+# =============================================================
+
+services:
+
+  # ── FastAPI back end ─────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dz-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # Read-only mount of the precomputed data — the API never
+      # writes here, and the host owns the source of truth.
+      - ./data:/app/data:ro
+      # The RAG index is built once and read by the API. Writable
+      # named volume so `docker compose down` doesn't wipe it.
+      - rag-index:/app/services/chatbot/index
+    environment:
+      # On Linux/macOS host-installed Ollama is reachable via
+      # `host.docker.internal` (mapped to the host gateway below).
+      # Inside the `llm` profile this is overridden to point at
+      # the Ollama service container.
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      OLLAMA_MODEL: qwen2.5:7b
+      LLM_BACKEND: ${LLM_BACKEND:-rule}
+      ALLOWED_ORIGINS: http://localhost:5173,http://localhost
+      EMBEDDING_MODEL: sentence-transformers/all-MiniLM-L6-v2
+    # Allow `host.docker.internal` resolution on Linux too
+    # (already works out of the box on Docker Desktop).
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+    networks: [dz-network]
+
+  # ── React front end (nginx) ──────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        # Browser hits the host's port 8000, NOT the container
+        # service name, because requests come FROM the user's
+        # browser — not from inside the docker network.
+        VITE_API_URL: http://localhost:8000/api
+        VITE_USE_MOCK: "false"
+    container_name: dz-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks: [dz-network]
+
+  # ── Ollama (OPT-IN: docker compose --profile llm up) ─────
+  # Why opt-in: the model weights are ~5 GB on first pull and
+  # inference is very slow without a GPU. Many users prefer to
+  # run Ollama directly on the host. Add `--profile llm` to
+  # bring this service into the project.
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["llm"]
+    container_name: dz-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-data:/root/.ollama
+    restart: unless-stopped
+    networks: [dz-network]
+    # On NVIDIA hosts, uncomment to expose GPUs:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - capabilities: [gpu]
+
+networks:
+  dz-network:
+    driver: bridge
+
+volumes:
+  # Named volume for the sentence-transformer vector index.
+  # Survives `docker compose down`; only wiped by `down -v`.
+  rag-index:
+  # Holds the downloaded Qwen2.5-7B weights (~5 GB).
+  ollama-data:

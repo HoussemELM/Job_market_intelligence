@@ -1,0 +1,110 @@
+[
+  {
+    "month": "2024-12",
+    "jobs": 1,
+    "remoteJobs": 0,
+    "uniqueCompanies": 1
+  },
+  {
+    "month": "2025-04",
+    "jobs": 6,
+    "remoteJobs": 0,
+    "uniqueCompanies": 1
+  },
+  {
+    "month": "2025-05",
+    "jobs": 18,
+    "remoteJobs": 0,
+    "uniqueCompanies": 1
+  },
+  {
+    "month": "2025-06",
+    "jobs": 10,
+    "remoteJobs": 0,
+    "uniqueCompanies": 1
+  },
+  {
+    "month": "2025-07",
+    "jobs": 24,
+    "remoteJobs": 0,
+    "uniqueCompanies": 1
+  },
+  {
+    "month": "2025-08",
+    "jobs": 143,
+    "remoteJobs": 0,
+    "uniqueCompanies": 58
+  },
+  {
+    "month": "2025-09",
+    "jobs": 76,
+    "remoteJobs": 0,
+    "uniqueCompanies": 39
+  },
+  {
+    "month": "2025-10",
+    "jobs": 93,
+    "remoteJobs": 0,
+    "uniqueCompanies": 48
+  },
+  {
+    "month": "2025-11",
+    "jobs": 101,
+    "remoteJobs": 2,
+    "uniqueCompanies": 38
+  },
+  {
+    "month": "2025-12",
+    "jobs": 99,
+    "remoteJobs": 1,
+    "uniqueCompanies": 55
+  },
+  {
+    "month": "2026-01",
+    "jobs": 79,
+    "remoteJobs": 0,
+    "uniqueCompanies": 38
+  },
+  {
+    "month": "2026-02",
+    "jobs": 69,
+    "remoteJobs": 1,
+    "uniqueCompanies": 32
+  },
+  {
+    "month": "2026-03",
+    "jobs": 170,
+    "remoteJobs": 6,
+    "uniqueCompanies": 40
+  },
+  {
+    "month": "2026-04",
+    "jobs": 649,
+    "remoteJobs": 6,
+    "uniqueCompanies": 63
+  },
+  {
+    "month": "2026-05",
+    "jobs": 69,
+    "remoteJobs": 0,
+    "uniqueCompanies": 42
+  },
+  {
+    "month": "2026-08",
+    "jobs": 1,
+    "remoteJobs": 0,
+    "uniqueCompanies": 1
+  },
+  {
+    "month": "2026-11",
+    "jobs": 1,
+    "remoteJobs": 1,
+    "uniqueCompanies": 1
+  },
+  {
+    "month": "2026-12",
+    "jobs": 1,
+    "remoteJobs": 0,
+    "uniqueCompanies": 1
+  }
+]

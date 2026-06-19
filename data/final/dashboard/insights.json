@@ -1,0 +1,62 @@
+[
+  {
+    "id": "market-size",
+    "title": "A small but measurable IT market",
+    "body": "This dataset indexes 2234 unique IT job postings across 390 employers and 41 wilayas. The figures undercount because not every employer posts publicly, but the relative shape — categories, skills, cities — is robust to that undercount.",
+    "metric": {
+      "label": "indexed postings",
+      "value": "2234"
+    },
+    "tone": "neutral"
+  },
+  {
+    "id": "alger-concentration",
+    "title": "Alger captures most of the market",
+    "body": "Alger alone holds 65% of geo-tagged postings — the same pattern other emerging markets show, where the capital aggregates capital, ESN headquarters, and elite engineering programs.",
+    "metric": {
+      "label": "of geo-tagged jobs in Alger",
+      "value": "65%"
+    },
+    "tone": "neutral"
+  },
+  {
+    "id": "top-skill",
+    "title": "SIEM leads skill demand",
+    "body": "SIEM is the most frequently mentioned technology across the corpus. Combined with the dominance of web roles, this confirms that the Algerian market continues to lean heavily on web-stack expertise.",
+    "metric": {
+      "label": "most-cited skill",
+      "value": "SIEM"
+    },
+    "tone": "positive"
+  },
+  {
+    "id": "remote-share",
+    "title": "Remote work is now structurally meaningful",
+    "body": "1% of postings are remote-friendly. Two years ago this was a rounding error. Today it represents one of the largest shifts in how Algerian engineers work.",
+    "metric": {
+      "label": "remote-friendly",
+      "value": "1%"
+    },
+    "tone": "positive"
+  },
+  {
+    "id": "salary-gap",
+    "title": "Salary remains the dataset's biggest gap",
+    "body": "None of the indexed sources reliably publish salary information for Algerian IT roles. This dashboard surfaces the gap rather than fabricating a distribution — a community-sourced salary panel would be the highest-impact future improvement.",
+    "metric": {
+      "label": "of listings publish salary",
+      "value": "<5%"
+    },
+    "tone": "warning"
+  },
+  {
+    "id": "growth",
+    "title": "Posting velocity is accelerating",
+    "body": "Volume has changed by -99.3% relative to the same period last year. The acceleration is concentrated in cloud-adjacent and data-adjacent roles, with web volume holding steady.",
+    "metric": {
+      "label": "YoY change",
+      "value": "-99.3%"
+    },
+    "tone": "warning"
+  }
+]

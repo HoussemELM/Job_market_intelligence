@@ -1,0 +1,52 @@
+[
+  {
+    "category": "Software Engineering",
+    "count": 1604,
+    "share": 0.718
+  },
+  {
+    "category": "Web Development",
+    "count": 282,
+    "share": 0.1262
+  },
+  {
+    "category": "Product & Design",
+    "count": 86,
+    "share": 0.0385
+  },
+  {
+    "category": "Mobile Development",
+    "count": 79,
+    "share": 0.0354
+  },
+  {
+    "category": "Cybersecurity",
+    "count": 55,
+    "share": 0.0246
+  },
+  {
+    "category": "DevOps & Cloud",
+    "count": 47,
+    "share": 0.021
+  },
+  {
+    "category": "IT Support",
+    "count": 39,
+    "share": 0.0175
+  },
+  {
+    "category": "Data & AI",
+    "count": 23,
+    "share": 0.0103
+  },
+  {
+    "category": "QA & Testing",
+    "count": 13,
+    "share": 0.0058
+  },
+  {
+    "category": "Embedded & Hardware",
+    "count": 6,
+    "share": 0.0027
+  }
+]

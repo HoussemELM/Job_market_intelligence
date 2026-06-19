@@ -1,0 +1,14 @@
+{
+  "totalJobs": 2234,
+  "totalCompanies": 390,
+  "totalWilayas": 41,
+  "topSkill": "SIEM",
+  "topCity": "Alger",
+  "topCategory": "Software Engineering",
+  "remotePct": 0.012981199641897942,
+  "avgSkillsPerJob": 0.03222918531781558,
+  "jobsLast30Days": 2,
+  "growthRate": -99.3,
+  "avgSalary": null,
+  "medianSalary": null
+}

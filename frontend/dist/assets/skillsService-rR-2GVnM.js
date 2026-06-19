@@ -1,0 +1,1 @@
+import{k as l,H as i}from"./index-CFsn_kyI.js";const o={async list(){try{const r=await l.get("/skills");return i(r)}catch(r){throw console.error("[skillsService] list failed",r),r}},async byGroup(){return(await o.list()).reduce((s,t)=>{var e;return(s[e=t.group]??(s[e]=[])).push(t),s},{})}};export{o as s};

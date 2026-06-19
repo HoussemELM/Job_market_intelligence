@@ -1,0 +1,302 @@
+[
+  {
+    "city": "Alger",
+    "category": "Software Engineering",
+    "count": 273
+  },
+  {
+    "city": "Alger",
+    "category": "Web Development",
+    "count": 59
+  },
+  {
+    "city": "Alger",
+    "category": "Mobile Development",
+    "count": 15
+  },
+  {
+    "city": "Alger",
+    "category": "Data & AI",
+    "count": 5
+  },
+  {
+    "city": "Alger",
+    "category": "DevOps & Cloud",
+    "count": 10
+  },
+  {
+    "city": "Alger",
+    "category": "Cybersecurity",
+    "count": 34
+  },
+  {
+    "city": "Alger",
+    "category": "Product & Design",
+    "count": 21
+  },
+  {
+    "city": "Alger",
+    "category": "QA & Testing",
+    "count": 1
+  },
+  {
+    "city": "Alger",
+    "category": "IT Support",
+    "count": 26
+  },
+  {
+    "city": "Alger",
+    "category": "Embedded & Hardware",
+    "count": 1
+  },
+  {
+    "city": "Oran",
+    "category": "Software Engineering",
+    "count": 28
+  },
+  {
+    "city": "Oran",
+    "category": "Web Development",
+    "count": 2
+  },
+  {
+    "city": "Oran",
+    "category": "Mobile Development",
+    "count": 1
+  },
+  {
+    "city": "Oran",
+    "category": "Data & AI",
+    "count": 0
+  },
+  {
+    "city": "Oran",
+    "category": "DevOps & Cloud",
+    "count": 0
+  },
+  {
+    "city": "Oran",
+    "category": "Cybersecurity",
+    "count": 8
+  },
+  {
+    "city": "Oran",
+    "category": "Product & Design",
+    "count": 0
+  },
+  {
+    "city": "Oran",
+    "category": "QA & Testing",
+    "count": 0
+  },
+  {
+    "city": "Oran",
+    "category": "IT Support",
+    "count": 2
+  },
+  {
+    "city": "Oran",
+    "category": "Embedded & Hardware",
+    "count": 0
+  },
+  {
+    "city": "Blida",
+    "category": "Software Engineering",
+    "count": 26
+  },
+  {
+    "city": "Blida",
+    "category": "Web Development",
+    "count": 3
+  },
+  {
+    "city": "Blida",
+    "category": "Mobile Development",
+    "count": 1
+  },
+  {
+    "city": "Blida",
+    "category": "Data & AI",
+    "count": 0
+  },
+  {
+    "city": "Blida",
+    "category": "DevOps & Cloud",
+    "count": 0
+  },
+  {
+    "city": "Blida",
+    "category": "Cybersecurity",
+    "count": 0
+  },
+  {
+    "city": "Blida",
+    "category": "Product & Design",
+    "count": 3
+  },
+  {
+    "city": "Blida",
+    "category": "QA & Testing",
+    "count": 1
+  },
+  {
+    "city": "Blida",
+    "category": "IT Support",
+    "count": 0
+  },
+  {
+    "city": "Blida",
+    "category": "Embedded & Hardware",
+    "count": 0
+  },
+  {
+    "city": "Boumerdes",
+    "category": "Software Engineering",
+    "count": 21
+  },
+  {
+    "city": "Boumerdes",
+    "category": "Web Development",
+    "count": 3
+  },
+  {
+    "city": "Boumerdes",
+    "category": "Mobile Development",
+    "count": 0
+  },
+  {
+    "city": "Boumerdes",
+    "category": "Data & AI",
+    "count": 0
+  },
+  {
+    "city": "Boumerdes",
+    "category": "DevOps & Cloud",
+    "count": 0
+  },
+  {
+    "city": "Boumerdes",
+    "category": "Cybersecurity",
+    "count": 0
+  },
+  {
+    "city": "Boumerdes",
+    "category": "Product & Design",
+    "count": 1
+  },
+  {
+    "city": "Boumerdes",
+    "category": "QA & Testing",
+    "count": 0
+  },
+  {
+    "city": "Boumerdes",
+    "category": "IT Support",
+    "count": 0
+  },
+  {
+    "city": "Boumerdes",
+    "category": "Embedded & Hardware",
+    "count": 0
+  },
+  {
+    "city": "Setif",
+    "category": "Software Engineering",
+    "count": 10
+  },
+  {
+    "city": "Setif",
+    "category": "Web Development",
+    "count": 3
+  },
+  {
+    "city": "Setif",
+    "category": "Mobile Development",
+    "count": 1
+  },
+  {
+    "city": "Setif",
+    "category": "Data & AI",
+    "count": 0
+  },
+  {
+    "city": "Setif",
+    "category": "DevOps & Cloud",
+    "count": 0
+  },
+  {
+    "city": "Setif",
+    "category": "Cybersecurity",
+    "count": 0
+  },
+  {
+    "city": "Setif",
+    "category": "Product & Design",
+    "count": 0
+  },
+  {
+    "city": "Setif",
+    "category": "QA & Testing",
+    "count": 0
+  },
+  {
+    "city": "Setif",
+    "category": "IT Support",
+    "count": 0
+  },
+  {
+    "city": "Setif",
+    "category": "Embedded & Hardware",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "Software Engineering",
+    "count": 12
+  },
+  {
+    "city": "Tipaza",
+    "category": "Web Development",
+    "count": 2
+  },
+  {
+    "city": "Tipaza",
+    "category": "Mobile Development",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "Data & AI",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "DevOps & Cloud",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "Cybersecurity",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "Product & Design",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "QA & Testing",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "IT Support",
+    "count": 0
+  },
+  {
+    "city": "Tipaza",
+    "category": "Embedded & Hardware",
+    "count": 0
+  }
+]

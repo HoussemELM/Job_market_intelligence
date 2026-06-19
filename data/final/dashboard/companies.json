@@ -1,0 +1,202 @@
+[
+  {
+    "company": "Icosnet",
+    "openings": 24,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Ooredoo",
+    "openings": 20,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "HUAWEI TELECOMMUNICATIONS ALGERIA SARL",
+    "openings": 18,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Keep Contact",
+    "openings": 18,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.056,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Djezzy",
+    "openings": 17,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Deltalog",
+    "openings": 16,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Yassir",
+    "openings": 16,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "AYRADE",
+    "openings": 15,
+    "topCategory": "Software Engineering",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Intaj Mohtawayat",
+    "openings": 15,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Transsion Algeria",
+    "openings": 12,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "BOMARE COMPANY (Stream System)",
+    "openings": 10,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Entreprise d'appui au développement du numérique (EADN)",
+    "openings": 10,
+    "topCategory": "Software Engineering",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Digi Booking",
+    "openings": 8,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Hikma Virtual Partners",
+    "openings": 7,
+    "topCategory": "Software Engineering",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Originova",
+    "openings": 7,
+    "topCategory": "Web Development",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "BBS-Solutions",
+    "openings": 6,
+    "topCategory": "Software Engineering",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "NetBeOpen",
+    "openings": 6,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "SIG Service",
+    "openings": 6,
+    "topCategory": "Software Engineering",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Sadeem Informatique",
+    "openings": 6,
+    "topCategory": "Web Development",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Sarl Hydrotriz",
+    "openings": 6,
+    "topCategory": "Software Engineering",
+    "topCity": "Blida",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Wissal System Group",
+    "openings": 6,
+    "topCategory": "DevOps & Cloud",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "AE2I Algérie",
+    "openings": 5,
+    "topCategory": "Software Engineering",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Arys Engineering",
+    "openings": 5,
+    "topCategory": "Web Development",
+    "topCity": "Alger",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "Beyn",
+    "openings": 5,
+    "topCategory": "Software Engineering",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  },
+  {
+    "company": "BigNova",
+    "openings": 5,
+    "topCategory": "Mobile Development",
+    "topCity": "—",
+    "remoteShare": 0.0,
+    "sector": "ESN / Consulting"
+  }
+]

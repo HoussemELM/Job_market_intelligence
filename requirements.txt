@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────
+# Algeria IT Job Market Dashboard — Requirements
+# Install: pip install -r requirements.txt
+# Then run Playwright browsers: playwright install chromium
+# ─────────────────────────────────────────────────────────────
+
+# ── Scraping ─────────────────────────────────────────────────
+playwright>=1.40.0          # Emploitic + Ouedkniss scraper (headless browser)
+requests>=2.31.0            # Rekrute scraper (HTTP requests)
+beautifulsoup4>=4.12.0      # Rekrute scraper (HTML parsing)
+lxml>=4.9.0                 # Fast BS4 parser backend
+fake-useragent>=1.4.0       # Rotate user-agent strings
+telethon>=1.36.0            # Telegram scraper
+
+# ── Data processing ───────────────────────────────────────────
+pandas>=2.0.0               # Data manipulation
+numpy>=1.26.0               # Numerical operations
+python-dateutil>=2.8.2      # Date parsing helpers
+python-slugify>=8.0.0       # String normalisation
+
+# ── NLP / Text ───────────────────────────────────────────────
+nltk>=3.8.0                 # Tokenization, stopwords
+scikit-learn>=1.3.0         # TF-IDF, clustering for EDA
+spacy>=3.7.0                # Advanced NLP (optional)
+
+# ── Visualisation ─────────────────────────────────────────────
+matplotlib>=3.8.0           # Static charts
+seaborn>=0.13.0             # Statistical plots
+plotly>=5.18.0              # Interactive charts for dashboard
+
+# ── Dashboard / LLM chatbot ───────────────────────────────────
+streamlit>=1.32.0           # Interactive web dashboard
+streamlit-chat>=0.1.1       # Chatbot UI component
+langchain>=0.1.0            # LLM orchestration
+langchain-community>=0.0.20 # Community LLM connectors
+openai>=1.12.0              # OpenAI API (GPT-4 chatbot backend)
+sentence-transformers>=2.5.0  # Local embeddings for RAG
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv>=1.0.0        # .env file loading
+tqdm>=4.66.0                # Progress bars
+colorama>=0.4.6             # Colored terminal output
+openpyxl>=3.1.0             # Excel export
